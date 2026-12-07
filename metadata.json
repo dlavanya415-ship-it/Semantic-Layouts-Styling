@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Roasters — Small-Batch Specialty Coffee",
+  "description": "Responsive landing page for Kestrel Roasters, a small-batch Nordic-style specialty coffee roaster in Portland, Oregon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
